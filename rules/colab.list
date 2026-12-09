@@ -1,0 +1,11 @@
+# Google Colab
+# Route Colab control plane & runtime proxy to target region (e.g. US) for GPU/TPU capacity pools.
+# Usage in Surge [Rule] (place BEFORE generic Google rules):
+#   RULE-SET,https://raw.githubusercontent.com/backrunner/surge-rules/main/rules/colab.list,US
+
+DOMAIN-SUFFIX,colab.research.google.com
+DOMAIN-SUFFIX,colab.pa.googleapis.com
+DOMAIN-SUFFIX,colaboratory.googleapis.com
+DOMAIN-SUFFIX,colab.googleapis.com
+DOMAIN-SUFFIX,colab.dev
+DOMAIN-SUFFIX,colab.usercontent.google.com
